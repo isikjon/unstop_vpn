@@ -8,7 +8,7 @@ class AppConfig {
   static const String apiBase = 'https://dev-game.404.mn/api';
 
   /// API-ключ — одинаковый для клиента и сервера.
-  static const String apiKey = 'aksdSDA12osadQWE493123wsaS';
+  static const String apiKey = String.fromEnvironment('API_KEY');
 
   /// Telegram bot username (without @). Used for deep links and
   /// "open bot" buttons throughout the app.
